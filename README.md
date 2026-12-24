@@ -4,7 +4,7 @@ A 100% free, automated tool that parses your resume, finds real job postings fro
 
 ---
 
-## ⚡ Quick Startt
+## ⚡ Quick Start
 
 ### 1. Configure Free Email Dispatch (One-Time Setup)
 Open [`.env`](file:///D:/Job%20Finder/.env) in the project folder and set your Gmail credentials:
